@@ -13,6 +13,7 @@
 1. - [x] Perform the app upgrade on the current server and verify all is well.
 1. - [ ] Re-register journals.uc.edu to the new server
 1. - [x] Move the Isilon mount to the new server
+1. - [ ] Package source code in github repo for deployment (merge changes from qa branch, etc).
 1. - [ ] Copy/sftp the upgraded source code to the new server and verify all is well.  The app will use the existing database.
 1. - [ ] Run upgrade script/migration.
 1. - [ ] Bring site up and notify stakeholders. 
